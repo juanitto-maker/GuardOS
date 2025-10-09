@@ -100,7 +100,7 @@ We're building GuardOS together — your input is welcome!
 
 Curious how GuardOS handles firmware implants, Android backdoors, censorship, or social engineering? Wondering why we chose Heads over Libreboot, or Flatpak over VMs?
 
-👉 Read our comprehensive **[Security & Architecture Q&A](./docs/SECURITY_QA.md)** — compiled from an expert review session. It answers hard questions, admits blind spots, and explains why GuardOS remains relevant even under digital authoritarianism.
+👉 Read our comprehensive **[Security & Architecture Q&A](./docs/SECURITY_QA.md)** — It answers hard questions, admits blind spots, and explains why GuardOS remains relevant even under digital authoritarianism.
 
 ---
 
