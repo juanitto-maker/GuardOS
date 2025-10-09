@@ -62,7 +62,47 @@ Below is an interactive diagram (renderable on GitHub, GitLab, Obsidian, VS Code
 - Central “GuardPanel” UI for alerting and user decisions.
 - Containment principle: breaches must not cross layers.
 
-```mermaid,
+Direct Chat
+
+
+Qwen Icon
+qwen3-max-preview
+Qwen Icon
+qwen3-max-preview
+Exactly right — you’re 99% there. ✅
+
+To embed Mermaid diagrams in your Markdown files (like THREAT_MODEL.md) so they render properly on GitHub, GitLab, VS Code, Obsidian, etc., here’s the precise, foolproof syntax:
+
+✅ HOW TO INSERT MERMAID IN MARKDOWN
+Markdown
+
+```mermaid
+graph TD
+    A[Attacker] --> B[Layer 6: Human Decisions]
+    ... (your full Mermaid code here)
+    class AA decision
+text
+
+
+> ⚠️ **Critical Notes**:
+> - Use **triple backticks** → ````
+> - Immediately after the first triple backticks, write the word **`mermaid`** (lowercase, no spaces).
+> - Paste your entire Mermaid diagram code inside.
+> - Close with another set of triple backticks → ````
+> - **No indentation** — start at column 0.
+
+---
+
+## 🖼️ EXAMPLE SNIPPET FOR YOUR FILE
+
+Here’s exactly how it should look in your `docs/THREAT_MODEL.md`:
+
+```markdown
+## 🖼️ Visual Overview: The Security Onion with MITRE ATT&CK Mapping
+
+Below is an interactive diagram showing GuardOS's layered defense model.
+
+```mermaid
 graph TD
     A[Attacker] --> B[Layer 6: Human Decisions]
     A --> C[Layer 5: Identity & Credentials]
@@ -74,7 +114,7 @@ graph TD
 
     style A fill:#d32f2f,stroke:#333,color:white
 
-    %% Defense Layers — Deep Green + White Text (High Contrast)
+    %% Defense Layers
     B --> B1["🛡️ AI Advisor<br>(Aegis LLM)"]
     C --> C1["🔐 TPM-Sealed Vault<br>FIDO2 / Passkeys"]
     D --> D1["📡 eBPF Firewall<br>USBGuard / MAC Filter"]
@@ -83,7 +123,6 @@ graph TD
     G --> G1["⚙️ Lockdown Mode<br>LSM + Module Sig"]
     H --> H1["🔌 Heads + Coreboot<br>Measured Boot + TPM Attest"]
 
-    %% Apply high-contrast green + white text
     style B1 fill:#2e7d32,stroke:#333,color:white
     style C1 fill:#2e7d32,stroke:#333,color:white
     style D1 fill:#2e7d32,stroke:#333,color:white
@@ -92,7 +131,6 @@ graph TD
     style G1 fill:#2e7d32,stroke:#333,color:white
     style H1 fill:#2e7d32,stroke:#333,color:white
 
-    %% Containment Boundaries
     subgraph "🛡️ CONTAINMENT ZONES"
         B1
         C1
@@ -103,7 +141,6 @@ graph TD
         H1
     end
 
-    %% MITRE ATT&CK Mapping
     A -->|T1566 Phishing| B
     A -->|T1078 Valid Accounts| C
     A -->|T1090 Proxy| D
@@ -112,7 +149,6 @@ graph TD
     A -->|T1055 Process Injection| G
     A -->|T1542 BIOS/UEFI Rootkit| H
 
-    %% Detection & Response
     B1 -->|Alert + Explain| Z[GuardPanel UI]
     C1 -->|Attest Failure| Z
     D1 -->|Block + Log| Z
@@ -123,11 +159,9 @@ graph TD
 
     Z --> AA[User Decision: Allow / Block / Quarantine]
 
-    %% Style response boxes
-    style Z fill:#0288d1,stroke:#333,color:white   %% Deep blue panel
-    style AA fill:#ffa000,stroke:#333,color:black  %% Amber decision — black text for max contrast
+    style Z fill:#0288d1,stroke:#333,color:white
+    style AA fill:#ffa000,stroke:#333,color:black
 
-    %% Define reusable classes (optional, for scaling)
     classDef layer fill:#f5f5f5,stroke:#9e9e9e,color:#333;
     classDef defense fill:#2e7d32,stroke:#333,color:white;
     classDef attack fill:#d32f2f,stroke:#333,color:white;
@@ -139,4 +173,3 @@ graph TD
     class A attack
     class Z response
     class AA decision
-    
