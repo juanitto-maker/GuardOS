@@ -81,7 +81,7 @@ graph TD
 
     style A fill:#ff6b6b,stroke:#333,color:white
 
-    %% Defense Layers
+    %% Defense Layers — FORCE WHITE TEXT
     B --> B1["🛡️ AI Advisor<br>(Aegis LLM)"]
     C --> C1["🔐 TPM-Sealed Vault<br>FIDO2 / Passkeys"]
     D --> D1["📡 eBPF Firewall<br>USBGuard / MAC Filter"]
@@ -89,6 +89,15 @@ graph TD
     F --> F1["🧱 Immutable NixOS<br>Rollback + Signed Configs"]
     G --> G1["⚙️ Lockdown Mode<br>LSM + Module Sig"]
     H --> H1["🔌 Heads + Coreboot<br>Measured Boot + TPM Attest"]
+
+    %% Apply white text to all defense nodes
+    style B1 fill:#a8e6cf,stroke:#333,color:white
+    style C1 fill:#a8e6cf,stroke:#333,color:white
+    style D1 fill:#a8e6cf,stroke:#333,color:white
+    style E1 fill:#a8e6cf,stroke:#333,color:white
+    style F1 fill:#a8e6cf,stroke:#333,color:white
+    style G1 fill:#a8e6cf,stroke:#333,color:white
+    style H1 fill:#a8e6cf,stroke:#333,color:white
 
     %% Containment Boundaries
     subgraph "🛡️ CONTAINMENT ZONES"
@@ -101,7 +110,7 @@ graph TD
         H1
     end
 
-    %% MITRE ATT&CK Mapping
+    %% MITRE ATT&CK Mapping — Keep attacker red with white text
     A -->|T1566 Phishing| B
     A -->|T1078 Valid Accounts| C
     A -->|T1090 Proxy| D
@@ -110,7 +119,7 @@ graph TD
     A -->|T1055 Process Injection| G
     A -->|T1542 BIOS/UEFI Rootkit| H
 
-    %% Detection & Response
+    %% Detection & Response — Blue panel and yellow decision box
     B1 -->|Alert + Explain| Z[GuardPanel UI]
     C1 -->|Attest Failure| Z
     D1 -->|Block + Log| Z
@@ -121,13 +130,19 @@ graph TD
 
     Z --> AA[User Decision: Allow / Block / Quarantine]
 
+    %% Style response boxes with readable text
     style Z fill:#4ecdc4,stroke:#333,color:black
     style AA fill:#ffe66d,stroke:#333,color:black
 
-    classDef layer fill:#f0f0f0,stroke:#999;
-    classDef defense fill:#a8e6cf,stroke:#333;
-    classDef attack fill:#ffaaa5,stroke:#333;
+    %% Optional: Define reusable classes (if you add more nodes later)
+    classDef layer fill:#f0f0f0,stroke:#999,color:#333;
+    classDef defense fill:#a8e6cf,stroke:#333,color:white;
+    classDef attack fill:#ffaaa5,stroke:#333,color:white;
+    classDef response fill:#4ecdc4,stroke:#333,color:black;
+    classDef decision fill:#ffe66d,stroke:#333,color:black;
 
     class B,C,D,E,F,G,H layer
     class B1,C1,D1,E1,F1,G1,H1 defense
     class A attack
+    class Z response
+    class AA decision
