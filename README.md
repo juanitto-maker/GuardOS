@@ -93,6 +93,14 @@ We're building GuardOS together — your input is welcome!
   - Flatpak sandbox and firewall testing
   - Installer polish (`build.sh`)
   - Real-device reproducibility feedback
+ 
+---
+
+## 🔍 Deep Dive: Security Q&A
+
+Curious how GuardOS handles firmware implants, Android backdoors, censorship, or social engineering? Wondering why we chose Heads over Libreboot, or Flatpak over VMs?
+
+👉 Read our comprehensive **[Security & Architecture Q&A](./docs/SECURITY_QA.md)** — compiled from an expert review session. It answers hard questions, admits blind spots, and explains why GuardOS remains relevant even under digital authoritarianism.
 
 ---
 
