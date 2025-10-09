@@ -63,7 +63,7 @@ Below is an interactive diagram (renderable on GitHub, GitLab, Obsidian, VS Code
 - Containment principle: breaches must not cross layers.
 
 ```mermaid
-    graph TD
+graph TD
     A[Attacker] --> B[Layer 6: Human Decisions]
     A --> C[Layer 5: Identity & Credentials]
     A --> D[Layer 4: Interfaces & Network]
@@ -139,3 +139,4 @@ Below is an interactive diagram (renderable on GitHub, GitLab, Obsidian, VS Code
     class A attack
     class Z response
     class AA decision
+    
