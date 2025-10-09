@@ -1,4 +1,4 @@
-# Threat Model
+# guardOS Threat Model
 
 ## In‑Scope
 - Malware, RATs, phishing, supply chain risks at OS/app level
@@ -49,13 +49,6 @@ Here’s exactly what to paste — including intro text so users know what they�
 
 Markdown
 
-# GuardOS Threat Model
-
-_Last Updated: 2025-04-05_  
-_Related: [SECURITY_QA.md](./SECURITY_QA.md), [GENESIS.md](../GENESIS.md)_
-
-> “Assume breach. Contain damage. Verify everything.”  
-> — GuardOS Principle #3
 
 ---
 
