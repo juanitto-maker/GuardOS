@@ -62,46 +62,6 @@ Below is an interactive diagram (renderable on GitHub, GitLab, Obsidian, VS Code
 - Central “GuardPanel” UI for alerting and user decisions.
 - Containment principle: breaches must not cross layers.
 
-Direct Chat
-
-
-Qwen Icon
-qwen3-max-preview
-Qwen Icon
-qwen3-max-preview
-Exactly right — you’re 99% there. ✅
-
-To embed Mermaid diagrams in your Markdown files (like THREAT_MODEL.md) so they render properly on GitHub, GitLab, VS Code, Obsidian, etc., here’s the precise, foolproof syntax:
-
-✅ HOW TO INSERT MERMAID IN MARKDOWN
-Markdown
-
-```mermaid
-graph TD
-    A[Attacker] --> B[Layer 6: Human Decisions]
-    ... (your full Mermaid code here)
-    class AA decision
-text
-
-
-> ⚠️ **Critical Notes**:
-> - Use **triple backticks** → ````
-> - Immediately after the first triple backticks, write the word **`mermaid`** (lowercase, no spaces).
-> - Paste your entire Mermaid diagram code inside.
-> - Close with another set of triple backticks → ````
-> - **No indentation** — start at column 0.
-
----
-
-## 🖼️ EXAMPLE SNIPPET FOR YOUR FILE
-
-Here’s exactly how it should look in your `docs/THREAT_MODEL.md`:
-
-```markdown
-## 🖼️ Visual Overview: The Security Onion with MITRE ATT&CK Mapping
-
-Below is an interactive diagram showing GuardOS's layered defense model.
-
 ```mermaid
 graph TD
     A[Attacker] --> B[Layer 6: Human Decisions]
