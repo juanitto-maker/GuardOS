@@ -62,7 +62,7 @@ Below is an interactive diagram (renderable on GitHub, GitLab, Obsidian, VS Code
 - Central “GuardPanel” UI for alerting and user decisions.
 - Containment principle: breaches must not cross layers.
 
-```mermaid
+```mermaid,
 graph TD
     A[Attacker] --> B[Layer 6: Human Decisions]
     A --> C[Layer 5: Identity & Credentials]
