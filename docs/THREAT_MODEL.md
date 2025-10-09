@@ -63,7 +63,7 @@ Below is an interactive diagram (renderable on GitHub, GitLab, Obsidian, VS Code
 - Containment principle: breaches must not cross layers.
 
 ```mermaid
-graph TD
+    graph TD
     A[Attacker] --> B[Layer 6: Human Decisions]
     A --> C[Layer 5: Identity & Credentials]
     A --> D[Layer 4: Interfaces & Network]
@@ -72,9 +72,9 @@ graph TD
     A --> G[Layer 1: Kernel / Drivers]
     A --> H[Layer 0: Firmware / Hardware]
 
-    style A fill:#ff6b6b,stroke:#333,color:white
+    style A fill:#d32f2f,stroke:#333,color:white
 
-    %% Defense Layers — FORCE WHITE TEXT
+    %% Defense Layers — Deep Green + White Text (High Contrast)
     B --> B1["🛡️ AI Advisor<br>(Aegis LLM)"]
     C --> C1["🔐 TPM-Sealed Vault<br>FIDO2 / Passkeys"]
     D --> D1["📡 eBPF Firewall<br>USBGuard / MAC Filter"]
@@ -83,14 +83,14 @@ graph TD
     G --> G1["⚙️ Lockdown Mode<br>LSM + Module Sig"]
     H --> H1["🔌 Heads + Coreboot<br>Measured Boot + TPM Attest"]
 
-    %% Apply white text to all defense nodes
-    style B1 fill:#a8e6cf,stroke:#333,color:white
-    style C1 fill:#a8e6cf,stroke:#333,color:white
-    style D1 fill:#a8e6cf,stroke:#333,color:white
-    style E1 fill:#a8e6cf,stroke:#333,color:white
-    style F1 fill:#a8e6cf,stroke:#333,color:white
-    style G1 fill:#a8e6cf,stroke:#333,color:white
-    style H1 fill:#a8e6cf,stroke:#333,color:white
+    %% Apply high-contrast green + white text
+    style B1 fill:#2e7d32,stroke:#333,color:white
+    style C1 fill:#2e7d32,stroke:#333,color:white
+    style D1 fill:#2e7d32,stroke:#333,color:white
+    style E1 fill:#2e7d32,stroke:#333,color:white
+    style F1 fill:#2e7d32,stroke:#333,color:white
+    style G1 fill:#2e7d32,stroke:#333,color:white
+    style H1 fill:#2e7d32,stroke:#333,color:white
 
     %% Containment Boundaries
     subgraph "🛡️ CONTAINMENT ZONES"
@@ -103,7 +103,7 @@ graph TD
         H1
     end
 
-    %% MITRE ATT&CK Mapping — Keep attacker red with white text
+    %% MITRE ATT&CK Mapping
     A -->|T1566 Phishing| B
     A -->|T1078 Valid Accounts| C
     A -->|T1090 Proxy| D
@@ -112,7 +112,7 @@ graph TD
     A -->|T1055 Process Injection| G
     A -->|T1542 BIOS/UEFI Rootkit| H
 
-    %% Detection & Response — Blue panel and yellow decision box
+    %% Detection & Response
     B1 -->|Alert + Explain| Z[GuardPanel UI]
     C1 -->|Attest Failure| Z
     D1 -->|Block + Log| Z
@@ -123,16 +123,16 @@ graph TD
 
     Z --> AA[User Decision: Allow / Block / Quarantine]
 
-    %% Style response boxes with readable text
-    style Z fill:#4ecdc4,stroke:#333,color:black
-    style AA fill:#ffe66d,stroke:#333,color:black
+    %% Style response boxes
+    style Z fill:#0288d1,stroke:#333,color:white   %% Deep blue panel
+    style AA fill:#ffa000,stroke:#333,color:black  %% Amber decision — black text for max contrast
 
-    %% Optional: Define reusable classes (if you add more nodes later)
-    classDef layer fill:#f0f0f0,stroke:#999,color:#333;
-    classDef defense fill:#a8e6cf,stroke:#333,color:white;
-    classDef attack fill:#ffaaa5,stroke:#333,color:white;
-    classDef response fill:#4ecdc4,stroke:#333,color:black;
-    classDef decision fill:#ffe66d,stroke:#333,color:black;
+    %% Define reusable classes (optional, for scaling)
+    classDef layer fill:#f5f5f5,stroke:#9e9e9e,color:#333;
+    classDef defense fill:#2e7d32,stroke:#333,color:white;
+    classDef attack fill:#d32f2f,stroke:#333,color:white;
+    classDef response fill:#0288d1,stroke:#333,color:white;
+    classDef decision fill:#ffa000,stroke:#333,color:black;
 
     class B,C,D,E,F,G,H layer
     class B1,C1,D1,E1,F1,G1,H1 defense
