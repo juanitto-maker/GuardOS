@@ -96,7 +96,6 @@ We're building GuardOS together — your input is welcome!
  
 ---
 
-```markdown
 ## 🚀 Enhanced Security Features
 
 ### Dual Boot Options
