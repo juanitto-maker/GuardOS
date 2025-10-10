@@ -96,6 +96,21 @@ We're building GuardOS together — your input is welcome!
  
 ---
 
+```markdown
+## 🚀 Enhanced Security Features
+
+### Dual Boot Options
+GuardOS introduces an innovative dual-boot system with two security modes:
+
+- **Simple GuardOS**: Traditional bare-metal execution for maximum performance
+- **GuardOS²Q+**: Advanced virtualization mode running GuardOS within QEMU for ultimate security isolation
+
+This unique approach allows you to choose the right balance of performance and security for your workflow. GuardOS²Q+ is particularly recommended for AI development, security research, and testing untrusted code.
+
+[Learn more about dual-boot options](doc/dual-boot-options.md)
+
+---
+
 ## 🔍 Deep Dive: Security Q&A
 
 Curious how GuardOS handles firmware implants, Android backdoors, censorship, or social engineering? Wondering why we chose Heads over Libreboot, or Flatpak over VMs?
