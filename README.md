@@ -106,7 +106,7 @@ GuardOS introduces an innovative dual-boot system with two security modes:
 
 This unique approach allows you to choose the right balance of performance and security for your workflow. GuardOS²Q+ is particularly recommended for AI development, security research, and testing untrusted code.
 
-[Learn more about dual-boot options](doc/dual-boot-options.md)
+[Learn more about dual-boot options](doc/DUAL_BOOT_OPTION.md)
 
 ---
 
