@@ -79,4 +79,43 @@ A phased plan with clear milestones up to **v1.0 bootable & working**. Items bey
 - Tier 1 (v1 target): Lenovo **X230**, **T480**, Framework 13
 - Tier 2 (post‑v1): Framework 16, MinisForum UM series, ThinkPad X270/T14
 
+---
+
+## 🧠 v0.4a — Aegis AI (Local Gemma 4)
+- [ ] Integrate Ollama as NixOS systemd service in flake.nix
+- [ ] Auto-pull gemma4:4b on first install (with SHA256 verification)
+- [ ] Create aegis.sh daemon: reads security events → queries Ollama → outputs explanations
+- [ ] GuardPanel UI: Aegis chat widget (terminal + optional GUI)
+- [ ] Hardware-adaptive model selection (1b vs 4b based on available RAM)
+- [ ] Aegis sandboxing: no outbound network access
+
+---
+
+## 🧩 v0.5a — NixOS Customization Assistant
+- [ ] Aegis can read and explain current system configuration
+- [ ] Interactive Q&A to generate personalized nix config fragments
+- [ ] Validate generated Nix expressions before applying (dry-run)
+- [ ] User preference profile stored locally (SQLite)
+- [ ] One-command apply: `guardos-apply <config-fragment>`
+
+---
+
+## 📦 v0.6 — GuardOS Community Library
+- [ ] Public index of GuardOS customization modules (Nix expressions + configs)
+- [ ] Categories: security profiles, DE setups, developer environments, privacy tools, accessibility
+- [ ] Free and paid tiers (paid modules support contributors)
+- [ ] Aegis can search, preview, and install modules from the library
+- [ ] All modules signed by maintainer keys — Aegis verifies before install
+- [ ] Contributor submission workflow via GitHub + automated security review
+
+---
+
+## 🔬 Long-term — Aegis Fine-tuning
+- [ ] Collect (opt-in, anonymized) GuardOS config interaction dataset
+- [ ] LoRA fine-tune Gemma 4 on NixOS + GuardOS corpus
+- [ ] Distribute fine-tuned model via Community Library (signed)
+- [ ] Community fine-tuning contributions (domain-specific: journalist, developer, activist profiles)
+
+---
+
 > Issues labeled `good first issue` and `help wanted` map to the active milestone.

@@ -14,7 +14,7 @@
 Traditional security focuses on the perimeter. Modern attacks move across layers: firmware, boot, OS, apps, network, cloud, and user. GuardOS defends **each layer** and binds them with a **local AI** (“Aegis”) that explains risk and suggests safe actions.
 
 ## Core Principles
-- **Local‑first AI** (offline by default)
+- **Local‑first AI** — Aegis runs Gemma 4 via Ollama, fully offline. No cloud, no API keys. Fast for short tasks, thoughtful for complex ones.
 - **Zero trust on a single machine**
 - **Immutable base, atomic rollback**
 - **Explainable security prompts**
@@ -23,7 +23,7 @@ Traditional security focuses on the perimeter. Modern attacks move across layers
 ## Quick Links
 - 📐 [Architecture](docs/ARCHITECTURE.md)
 - 🛡️ [Threat Model](docs/THREAT_MODEL.md)
-- 🧠 [AI Stack](docs/AI_STACK.md)
+- 🧠 [AI Stack](docs/AI_STACK.md) · [Aegis AI Deep Dive](docs/AEGIS_AI.md)
 - 🧩 [Policy Engine](docs/POLICY_ENGINE.md)
 - 🧯 [Incident Response](docs/INCIDENT_RESPONSE.md)
 - 🧭 [Roadmap](ROADMAP.md)
@@ -88,6 +88,7 @@ We're building GuardOS together — your input is welcome!
 - 🔄 v0.2: Flatpak sandboxing + per-app firewall config ongoing
 - 🔄 v0.2: Contributor onboarding docs being drafted
 - 🧪 v0.3: QEMU bootable ISO in planning stage
+- 🔄 v0.4: Aegis AI (Gemma 4 + Ollama) — in design phase
 - 🧠 Looking for contributors on:
   - Aegis watchdog shell scripting (detection + logging)
   - Flatpak sandbox and firewall testing
